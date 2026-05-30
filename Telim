@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Şəxsi Veb Sayt</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header{
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1{
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    header p{
+      font-size: 20px;
+    }
+
+    nav{
+      background: #222;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a{
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover{
+      color: #00f2fe;
+    }
+
+    section{
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 40px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    section h2{
+      margin-bottom: 20px;
+      color: #4facfe;
+      font-size: 32px;
+    }
+
+    .skills{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill{
+      background: #4facfe;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .skill:hover{
+      transform: scale(1.05);
+      background: #00c6fb;
+    }
+
+    .contact p{
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    footer{
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+      margin-top: 40px;
+    }
+
+    @media(max-width: 768px){
+      header h1{
+        font-size: 36px;
+      }
+
+      section{
+        margin: 20px;
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Adınız Soyadınız</h1>
+    <p>Web Developer | Designer | Freelancer</p>
+  </header>
+
+  <nav>
+    <a href="#about">Haqqımda</a>
+    <a href="#skills">Bacarıqlarım</a>
+    <a href="#contact">Əlaqə</a>
+  </nav>
+
+  <section id="about">
+    <h2>Haqqımda</h2>
+    <p>
+      Salam! Mən müasir və funksional veb saytlar hazırlayan bir web developerəm.
+      HTML, CSS və JavaScript texnologiyalarından istifadə edərək responsive və estetik layihələr yaradıram.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Bacarıqlarım</h2>
+
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Responsive Design</div>
+      <div class="skill">UI/UX</div>
+      <div class="skill">WordPress</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Əlaqə</h2>
+
+    <div class="contact">
+      <p>📧 Email: example@mail.com</p>
+      <p>📱 Telefon: +994 XX XXX XX XX</p>
+      <p>🌐 Instagram: @yourprofile</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Bütün hüquqlar qorunur.</p>
+  </footer>
+
+</body>
+</html>
